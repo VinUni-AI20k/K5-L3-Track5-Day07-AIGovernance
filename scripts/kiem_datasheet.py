@@ -110,7 +110,7 @@ def main():
     con_pd = sum(r["phan_doi_huan_luyen"] == "co" for r in tap)
     if con_pd:
         b.w(f"{con_pd} hồ sơ đã phản đối dùng để huấn luyện vẫn nằm trong tập (xem lại Ngày 6: quyền phản đối)")
-    p(f"\nTập huấn luyện sau khi lọc: **{len(tap)} hồ sơ** từ {', '.join(giu) or "toàn bộ nguồn (chưa quyết định)"}.")
+    p(f"\nTập huấn luyện sau khi lọc: **{len(tap)} hồ sơ** từ {', '.join(giu) or 'toàn bộ nguồn (chưa quyết định)'}.")
 
     # ---------- 2. thành phần và nhãn theo nhóm
     for r in tap:

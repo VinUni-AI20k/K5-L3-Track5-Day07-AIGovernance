@@ -28,7 +28,7 @@ def dong_loi(out: str, n=3):
 
 def kiem_script(g, k, script, ten, ok_msg, *args):
     ma, out = chay(g, script, *args)
-    if "Traceback" in out:
+    if "Traceback" in out or "SyntaxError" in out:
         k.loi.append(f"{ten}: script {script} lỗi khi chạy; chạy riêng để xem chi tiết")
     elif ma:
         k.loi.append(f"{ten}: {dong_loi(out) or 'chạy python3 scripts/' + script + ' để xem'}")
